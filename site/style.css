@@ -101,12 +101,12 @@ ul,ol{list-style:none;margin:0;padding:0}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}
 .ph-sq{aspect-ratio:1/1}
 .ph-span{grid-column:span 2;aspect-ratio:2/1}
-.ph-span img{position:absolute;inset:0;object-position:50% 68%}
+.ph-span img{position:absolute;inset:0;object-position:50% 50%}
 
 /* Reviews: full-width photo with overlapping cream card */
 .feature{padding-bottom:64px}
 .ph-band{height:320px}
-.ph-band img{object-position:50% 62%}
+.ph-band img{object-position:50% 55%}
 .feature-card{position:relative;width:calc(100% - 32px);max-width:1040px;margin:-72px auto 0;padding:32px 24px;background:var(--bg);border:1px solid var(--line)}
 .reviews{display:grid;gap:28px;margin:28px 0 16px}
 .review{margin:0;padding-top:20px;border-top:1px solid var(--line)}

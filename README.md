@@ -69,8 +69,8 @@ too, because photos are cropped to fit. If you want better descriptions for blin
 edit the `alt="..."` text next to each image in `index.html`.
 
 ### Product photos from Pixabay
-The six `category-*.jpg` photos are free photos from Pixabay (free for commercial use, no credit needed).
-They are examples, not photos of this shop, and the site says so under the Products heading.
+The `category-*.jpg`, `hero.jpg` and `gallery-*.jpg` photos are free photos from Pixabay (free for commercial use, no credit needed).
+They are examples, not photos of this shop, and the site says so under the Products and Gallery headings. When you swap in real photos, delete those two notes in `index.html` (search `photo-note`) and the words "(example photo)" in the alt texts.
 Swap them for real shop photos when you have them.
 
 | File | Pixabay page |
@@ -81,6 +81,13 @@ Swap them for real shop photos when you have them.
 | `category-wardrobes.jpg` | https://pixabay.com/photos/bedroom-bed-interior-house-8428516/ |
 | `category-dining.jpg` | https://pixabay.com/photos/furniture-dining-table-dining-chairs-5058151/ |
 | `category-tables-chairs.jpg` | https://pixabay.com/photos/desk-chair-interior-design-nordic-6185023/ |
+| `hero.jpg` | https://pixabay.com/photos/interior-living-room-furniture-room-1961070/ |
+| `gallery-1.jpg` | https://pixabay.com/photos/furniture-armchair-decor-5050719/ |
+| `gallery-2.jpg` | https://pixabay.com/photos/bedroom-indoors-interior-design-bed-6577523/ |
+| `gallery-3.jpg` | https://pixabay.com/photos/bed-bedroom-closet-furniture-lamp-1839184/ |
+| `gallery-4.jpg` | https://pixabay.com/photos/dining-room-living-room-modern-3108037/ |
+| `gallery-5.jpg` | https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/ |
+| `gallery-6.jpg` | https://pixabay.com/photos/workplace-workspace-home-office-5517744/ |
 
 ### 3. Opening hours
 The site says **"Open 24 hours"** (from Google Maps) which still needs to be confirmed with the owner.
