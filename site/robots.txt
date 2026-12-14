@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://palfurniture.netlify.app/sitemap.xml
+Sitemap: https://pal-furniture.netlify.app/sitemap.xml

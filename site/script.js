@@ -50,4 +50,34 @@ var CONFIG = {
     if (img.complete && img.naturalWidth === 0) markMissing();
     else img.addEventListener('error', markMissing, { once: true });
   });
+
+  // Mobile menu button
+  var header = document.querySelector('.site-header');
+  var menuBtn = document.querySelector('.menu-btn');
+  if (header && menuBtn) {
+    header.classList.add('has-js');
+    var setMenu = function (open) {
+      header.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open);
+    };
+    menuBtn.addEventListener('click', function () { setMenu(!header.classList.contains('open')); });
+    header.querySelectorAll('.menu a').forEach(function (a) {
+      a.addEventListener('click', function () { setMenu(false); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && header.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+    });
+  }
+
+  // Gentle fade-in on scroll (only for blocks that start below the screen)
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('main h2, .cat, .gallery .ph, .feature-card, .about-grid > *, .visit-grid > *').forEach(function (el) {
+      if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add('reveal'); seen.observe(el); }
+    });
+  }
 })();

@@ -56,7 +56,7 @@ Replace each one with a real photo **using the exact same file name**. No code c
 | `category-wardrobes.jpg` | 800×600 | Wardrobes |
 | `category-dining.jpg` | 800×600 | Dining sets |
 | `category-tables-chairs.jpg` | 800×600 | Tables & chairs |
-| `gallery-1.jpg` | 800×800 | Wide shot of the showroom |
+| `gallery-1.jpg` | 1600×900 | Wide shot of the showroom (full-width photo behind the reviews) |
 | `gallery-2.jpg` | 800×800 | Beds in the shop |
 | `gallery-3.jpg` | 800×800 | Wardrobes in the shop |
 | `gallery-4.jpg` | 800×800 | Dining sets in the shop |
@@ -68,10 +68,24 @@ Keep each photo under about 200 KB so the site loads fast on mobile data. Other 
 too, because photos are cropped to fit. If you want better descriptions for blind users and Google,
 edit the `alt="..."` text next to each image in `index.html`.
 
+### Product photos from Pixabay
+The six `category-*.jpg` photos are free photos from Pixabay (free for commercial use, no credit needed).
+They are examples, not photos of this shop, and the site says so under the Products heading.
+Swap them for real shop photos when you have them.
+
+| File | Pixabay page |
+|---|---|
+| `category-beds.jpg` | https://pixabay.com/photos/bedroom-bed-bedside-lamp-490779/ |
+| `category-mattresses.jpg` | https://pixabay.com/photos/mattress-bed-pillow-sleep-relax-2489615/ |
+| `category-sofas.jpg` | https://pixabay.com/photos/living-room-couch-interior-room-2732939/ |
+| `category-wardrobes.jpg` | https://pixabay.com/photos/bedroom-bed-interior-house-8428516/ |
+| `category-dining.jpg` | https://pixabay.com/photos/furniture-dining-table-dining-chairs-5058151/ |
+| `category-tables-chairs.jpg` | https://pixabay.com/photos/desk-chair-interior-design-nordic-6185023/ |
+
 ### 3. Opening hours
-The site says **"Open 24 hours"** (from Google Maps) with an orange *[confirm with owner]* label.
+The site says **"Open 24 hours"** (from Google Maps) which still needs to be confirmed with the owner.
 If the hours are different, change them in `index.html` in these places:
-- [ ] Top strip under the header: `Open 24 hours`
+- [ ] Top bar above the header and the line under the hero buttons: `Open 24 hours`
 - [ ] "Why buy from Pal Furniture", point 03 (heading and sentence)
 - [ ] Visit & contact section: **Hours**
 - [ ] Footer: `Open 24 hours`
@@ -82,19 +96,17 @@ The address comes from Google Maps: *DNK, Paterkoti, Raighar, Kodovatta, Odisha 
 If it needs changing, edit it in `index.html` in the **Visit & contact** section, the **footer**,
 the `<head>` description, and the `address` block of the schema in the `<head>`.
 
-### 5. Orange "[TO ADD]" / "[confirm with owner]" labels
-These dashed orange labels are visible on the site so nothing gets forgotten. Fill in or delete each one in `index.html`:
-- [ ] Products: *[Owner to confirm the final list]*
-- [ ] Why us, point 03: *[confirm with owner]* (24 hours)
-- [ ] Visit & contact, WhatsApp: *[confirm with owner]*
-- [ ] Visit & contact, Hours: *[confirm with owner]*
-- [ ] Visit & contact, **Owner**: *[TO ADD]*
-- [ ] Visit & contact, **Established**: *[TO ADD]*
+### 5. Details still to confirm or add
+These are not shown on the website. They are notes inside `index.html`:
+- [ ] Confirm the final product list
+- [ ] Confirm the shop is open 24 hours
+- [ ] Confirm the WhatsApp number
+- [ ] Add the **Owner** name and **Established** year, if the owner wants them shown
 
-Search `index.html` for `class="todo"` to find them all.
+Search `index.html` for `TO CONFIRM` and `TO ADD` to find them.
 
 ### 6. Website address (after you deploy)
-The site assumes the address **`https://palfurniture.netlify.app/`**. Once you know the real one
+The site uses the address **`https://pal-furniture.netlify.app/`**. Once you know the real one
 (Netlify name or your own domain), replace that text in:
 - [ ] `site/index.html` (canonical link, Open Graph tags, schema `url` and `image`)
 - [ ] `site/robots.txt`
