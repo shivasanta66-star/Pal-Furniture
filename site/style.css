@@ -194,3 +194,19 @@ ul,ol{list-style:none;margin:0;padding:0}
   html{scroll-behavior:auto}
   .cat .ph img{transition:none}
 }
+
+/* ---------- Opening hero animation (plays once when the page loads) ---------- */
+@media (prefers-reduced-motion:no-preference){
+  .hero-copy > *{animation:hero-rise .8s cubic-bezier(.22,.7,.25,1) backwards}
+  .hero-copy > :nth-child(1){animation-delay:.1s}
+  .hero-copy > :nth-child(2){animation-delay:.2s}
+  .hero-copy > :nth-child(3){animation-delay:.35s}
+  .hero-copy > :nth-child(4){animation-delay:.45s}
+  .hero-copy > :nth-child(5){animation-delay:.55s}
+  .hero-copy > :nth-child(6){animation-delay:.7s}
+  .ph-hero{animation:hero-open 1.2s cubic-bezier(.65,0,.2,1) backwards}
+  .ph-hero img{animation:hero-settle 2s cubic-bezier(.22,.7,.25,1) backwards}
+}
+@keyframes hero-rise{from{opacity:0;transform:translateY(20px)}}
+@keyframes hero-open{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes hero-settle{from{transform:scale(1.08)}}
